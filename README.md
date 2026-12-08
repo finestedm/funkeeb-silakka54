@@ -1,5 +1,7 @@
 # FunkeeB Silakka54
 
+[FunkeeB website](https://funkeeb.awake-gem-8678.chatgpt.site/)
+
 A 54-key wired split ergonomic keyboard with a column-staggered layout, built by FunkeeB. Separate the two halves to suit your shoulders, and use layers to keep shortcuts, navigation and symbols within easy reach.
 
 [View on Etsy](https://www.etsy.com/listing/4462598582/) · [Open Vial Web](https://vial.rocks/) · [Original Silakka54 project](https://github.com/Squalius-cephalus/silakka54)
